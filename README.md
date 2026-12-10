@@ -17,6 +17,12 @@ It builds on lessons from [frontier-eval-research](https://github.com/vrondelli/
 
 Failures found along the way become *candidate* checks for the meta-eval. They are not auto-accepted rules: improving the meta-eval is itself a governed decision.
 
+## Lab loop
+
+The governed research record for this project lives in [`lab/`](lab/): accepted definitions (Eval, MetaEval, PerfectScore), artifact types, ontology, authority, evidence index, and the research DAG.
+
+For each new eval, research comes before grader changes — map the claim, boundary, authority, admitted context and unknowns; state a hypothesis with its falsifier; prove the gap with a failing case first; then track hypotheses, experiments and evidence as a DAG where proven nodes are superseded, never silently edited. The full workflow is in [`lab/records/RESEARCH-WORKFLOW.md`](lab/records/RESEARCH-WORKFLOW.md).
+
 ## What "perfect" means here
 
 A perfect score is not a number to chase. It means:
